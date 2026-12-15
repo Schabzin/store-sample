@@ -3,11 +3,11 @@ const OPEN_MIN = 8 * 60;
 const CLOSE_MIN = 18 * 60;
 
 const SPECIALS = [
-    { id: "chicken-combo", name: "Whole grilled chicken + 6 rolls", cents: 10999, validUntil: "2026-12-13" },
-    { id: "veg-pack", name: "Vegetable mix pack", cents: 4599, validUntil: "2026-12-13" },
-    { id: "maize-10kg", name: "Maize meal 10 kg", cents: 11999, validUntil: "2026-12-20" },
-    { id: "cooldrink-2l", name: "Cooldrink 2 L", cents: 2499, validUntil: "2026-12-06" },
-    { id: "braai-pack", name: "Braai pack 2 kg", cents: 17999, validUntil: "2026-11-30" },
+    { id: "chicken-combo", name: "Whole grilled chicken + 6 rolls", cents: 10999, validUntil: "2026-12-24" },
+    { id: "veg-pack", name: "Vegetable mix pack", cents: 4599, validUntil: "2026-12-31" },
+    { id: "maize-10kg", name: "Maize meal 10 kg", cents: 11999, validUntil: "2027-01-10" },
+    { id: "cooldrink-2l", name: "Cooldrink 2 L", cents: 2499, validUntil: "2027-01-17" },
+    { id: "braai-pack", name: "Braai pack 2 kg", cents: 17999, validUntil: "2027-01-31" },
 ];
 
 const PLATTERS = [
